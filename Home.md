@@ -11,4 +11,4 @@ You will need to make sure of 2 things, and this is very important:
 
 ***
 
-Now that you've done that, you can begin using ModdingUtilities. To get started, I'd recommend learning about what features you have available in the PatchQuestMod class.
+Now that you've done that, you can begin using ModdingUtilities. To get started, I'd recommend learning about what features you have available in the [PatchQuestMod](https://github.com/Millipede406/ModdingUtilities/wiki/PatchQuestMod) class.
